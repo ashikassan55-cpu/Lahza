@@ -1,0 +1,6 @@
+{
+  "name": "Lahza",
+  "description": "Replication of Lahza's premium coffee membership pre-launch page, featuring countdown, spot claim form, customized physical card, and high-fidelity Arabian aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
